@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**EshanSachora/EshanSachora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Eshan Sachora
 
-Here are some ideas to get you started:
+> **Strategy · Culture · Behaviour · Experience**  
+> *Everything is connected.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub. I run an independent lab where I explore how markets, human behavior, shared cultural meaning, and memorable design intersect—testing ideas in the real world rather than treating them in isolation.
+
+---
+
+### 🧭 Focus Areas & Background
+- **Education:** Pursuing an online BBA at **IIM Udaipur**,
+- **Core Interests:** Marketing strategy, brand building and global business.
+- **Working Loop:** `Investigate` → `Interpret` → `Design` → `Experiment` → `Build`
+
+---
+
+### 🧪 Featured Lab Project
+
+#### **The Second P - Place**
+An interactive 3D learning tool that transforms distribution course concepts into a navigable supply chain network linking factories, warehouses, digital platforms, retail stores, and end buyers.  
+🔗 **[Explore on my Business Lab](https://eshansachora.webflow.io)
+[https://eshansachora.github.io/marketing-mix-place-3d/][https://github.com/EshanSachora/marketing-mix-place-3d]**
+
+---
+
+### 🌐 Connect
+- **Portfolio & Lab:** [eshansachora.webflow.io](https://webflow.io)
+- **LinkIn** [www.linkedin.com/in/eshan-sachora]
+- **Email:** [eshan.sachora@outlook.com](mailto:eshan.sachora@outlook.com)
