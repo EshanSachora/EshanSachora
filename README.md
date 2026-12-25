@@ -26,6 +26,6 @@ An interactive 3D learning tool that transforms distribution course concepts int
 ---
 
 ### 🌐 Connect
-- **Portfolio & Lab:** [eshansachora.webflow.io](https://webflow.io)
+- **Portfolio & Lab:** [https://eshansachora.webflow.io)
 - **LinkIn** [www.linkedin.com/in/eshan-sachora]
 - **Email:** [eshan.sachora@outlook.com](mailto:eshan.sachora@outlook.com)
